@@ -1,0 +1,187 @@
+<manifest alg="2" build="2015.0.2.310" opt="false" iceEnabled="true" iceMarkupVersion="2" exportTarget="other" domain="www.welearn2fly.com" resolutions="1x" timestamp="1443512058605">
+  <folder name="css">
+    <file name="site_global.css" crc="513919863"/>
+    <file name="master_a-master.css" crc="4123623722" ref="index:gallery:about-us:sample-news:contact:news:services"/>
+    <file name="index.css" crc="3758895644" ref="index"/>
+    <file name="iefonts_index.css" crc="116760894" ref="index"/>
+    <file name="gallery.css" crc="3995667961" ref="gallery"/>
+    <file name="iefonts_gallery.css" crc="158682041" ref="gallery"/>
+    <file name="about-us.css" crc="404120804" ref="about-us"/>
+    <file name="iefonts_about-us.css" crc="280048660" ref="about-us"/>
+    <file name="sample-news.css" crc="268746713" ref="sample-news"/>
+    <file name="iefonts_sample-news.css" crc="4086206242" ref="sample-news"/>
+    <file name="contact.css" crc="339806723" ref="contact"/>
+    <file name="iefonts_contact.css" crc="49247149" ref="contact"/>
+    <file name="news.css" crc="4035373303" ref="news"/>
+    <file name="iefonts_news.css" crc="235503811" ref="news"/>
+    <file name="services.css" crc="4933124" ref="services"/>
+    <file name="iefonts_services.css" crc="471811033" ref="services"/>
+  </folder>
+  <folder name="fonts">
+    <file name="fontawesome-webfont.woff" crc="4005222151"/>
+    <file name="fontawesome-webfont.eot" crc="69270328"/>
+    <file name="fontawesome-webfont.svg" crc="347027170"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="196614522" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="museutils.js" crc="275725342" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="jquery.scrolleffects.js" crc="206645848" ref="tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us"/>
+    <file name="jquery.watch.js" crc="3999102769" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="jquery.musemenu.js" crc="4042164668" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="webpro.js" crc="3883484123" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>services:tablet>gallery:tablet>contact:index:services:gallery:contact"/>
+    <file name="musewpdisclosure.js" crc="404074387" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news"/>
+    <file name="musewpslideshow.js" crc="360574455" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="jquery.museoverlay.js" crc="342093292" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="touchswipe.js" crc="4218319045" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="pie.js" crc="3827607177" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery:news"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="185257658" ref="phone>index:phone>about-us:phone>news:phone>sample-news:tablet>index:tablet>about-us:tablet>news:tablet>sample-news:index:about-us:news:sample-news"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="form_check.php" crc="3932029206" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_throttle.php" crc="314685628" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_process.php" crc="401030677" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form-u30286.php" crc="4268641388" ref="phone>contact"/>
+    <file name="museredirect.js" crc="3899419633" ref="tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="form-u29631.php" crc="3978211828" ref="tablet>contact"/>
+    <file name="form-u23821.php" crc="95670771" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="logo_3.png" crc="172529337" seo="true" ref="phone>index:phone>about-us:phone>services:phone>gallery:phone>news:phone>contact:phone>sample-news:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="menu icon_1.png" crc="3980471222" ref="phone>index"/>
+    <file name="close icon_2.png" crc="277449063" ref="phone>index"/>
+    <file name="hover1.jpg" crc="381881324" ref="tablet>index:index"/>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="line 2.png" crc="4018456622" seo="true" ref="phone>index:phone>about-us:phone>services:tablet>index:tablet>about-us:tablet>services:index:about-us:services"/>
+    <file name="line 1.png" crc="4033382895" seo="true" ref="phone>index:phone>about-us:phone>gallery:phone>news:phone>contact:tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:index:about-us:services:gallery:contact:news"/>
+    <file name="line 3.png" crc="4257571884" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="u30291-17.png" crc="506541795" ref="phone>contact"/>
+    <file name="u30291-17-r.png" crc="3768360655" ref="phone>contact"/>
+    <file name="u30291-17-m.png" crc="3768360655" ref="phone>contact"/>
+    <file name="u30291-17-fs.png" crc="506541795" ref="phone>contact"/>
+    <file name="logo_4.png" crc="4022555396" seo="true" ref="tablet>index:tablet>about-us:tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>sample-news:index:about-us:services:gallery:contact:news:sample-news"/>
+    <file name="u29632-17.png" crc="506541795" ref="tablet>contact"/>
+    <file name="u29632-17-r.png" crc="3768360655" ref="tablet>contact"/>
+    <file name="u29632-17-m.png" crc="3768360655" ref="tablet>contact"/>
+    <file name="u29632-17-fs.png" crc="506541795" ref="tablet>contact"/>
+    <file name="u23840-17.png" crc="506541795" ref="contact"/>
+    <file name="u23840-17-r.png" crc="3768360655" ref="contact"/>
+    <file name="u23840-17-m.png" crc="3768360655" ref="contact"/>
+    <file name="u23840-17-fs.png" crc="506541795" ref="contact"/>
+    <file name="facebook.png" crc="258452767" ref="phone>about-us:tablet>about-us:about-us"/>
+    <file name="twitter.png" crc="516071924" ref="phone>about-us:tablet>about-us:about-us"/>
+    <file name="instagram.png" crc="3880809162" ref="phone>about-us:tablet>about-us:about-us"/>
+    <file name="google plus.png" crc="406851409" ref="phone>about-us:tablet>about-us:about-us"/>
+    <file name="s2.jpg" crc="525613710" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="s1.jpg" crc="4175550408" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="a1-u29970-fr.jpg" crc="338132635" ref="phone>index:tablet>index:index"/>
+    <file name="a2-u29974-fr.jpg" crc="430542344" ref="phone>index:tablet>index:index"/>
+    <file name="a2.jpg" crc="397006688" ref="phone>index:phone>about-us:tablet>about-us:tablet>news:about-us"/>
+    <file name="i3.jpg" crc="4059692287" seo="true" ref="phone>index:phone>about-us:phone>gallery:tablet>about-us:tablet>news:about-us:services"/>
+    <file name="g3.jpg" crc="4158178475" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="g4.jpg" crc="337333326" ref="phone>index:phone>gallery:tablet>index:tablet>gallery:index:gallery"/>
+    <file name="g5.jpg" crc="4194990294" ref="phone>index:phone>gallery:tablet>index:tablet>services:tablet>gallery:index:gallery"/>
+    <file name="g6.jpg" crc="497367853" ref="phone>index:tablet>index:index"/>
+    <file name="g1-u30029-fr.jpg" crc="512288011" ref="phone>index"/>
+    <file name="i5-u30030-fr.jpg" crc="3917016700" ref="phone>index:tablet>index"/>
+    <file name="i4.jpg" crc="325574905" ref="phone>about-us:phone>news:tablet>about-us:tablet>services:tablet>gallery:about-us:services"/>
+    <file name="g1.jpg" crc="529205862" ref="phone>gallery:phone>news:tablet>index:tablet>gallery:gallery:news"/>
+    <file name="g2.jpg" crc="3910020474" ref="phone>gallery:tablet>index:tablet>services:tablet>gallery:index:services:gallery"/>
+    <file name="g1174x183.jpg" crc="332810986" seo="true" ref="phone>gallery"/>
+    <file name="g2174x183.jpg" crc="4051382428" seo="true" ref="phone>gallery"/>
+    <file name="g3174x183.jpg" crc="4121365317" seo="true" ref="phone>gallery"/>
+    <file name="g4174x183.jpg" crc="124758431" seo="true" ref="phone>gallery"/>
+    <file name="g5174x183.jpg" crc="385109178" seo="true" ref="phone>gallery"/>
+    <file name="i3174x183.jpg" crc="3794118702" seo="true" ref="phone>gallery"/>
+    <file name="i2.jpg" crc="46981689" ref="phone>news:tablet>services:tablet>news:services:gallery:news"/>
+    <file name="i3-u29007-fr.jpg" crc="70783613" ref="tablet>index:index"/>
+    <file name="i5.jpg" crc="289978434" seo="true" ref="tablet>services:services"/>
+    <file name="i5195x205.jpg" crc="460200205" seo="true" ref="tablet>services"/>
+    <file name="i4195x205.jpg" crc="3905379607" seo="true" ref="tablet>services"/>
+    <file name="i2195x205.jpg" crc="3783326236" seo="true" ref="tablet>services"/>
+    <file name="g2195x205.jpg" crc="441876383" seo="true" ref="tablet>services"/>
+    <file name="g3195x205.jpg" crc="4290282358" seo="true" ref="tablet>services"/>
+    <file name="g5195x205.jpg" crc="4182958198" seo="true" ref="tablet>services"/>
+    <file name="g1222x233.jpg" crc="4229146478" seo="true" ref="tablet>gallery"/>
+    <file name="g2222x233.jpg" crc="3909874164" seo="true" ref="tablet>gallery"/>
+    <file name="g3222x233.jpg" crc="3940519382" seo="true" ref="tablet>gallery"/>
+    <file name="g4222x233.jpg" crc="3928475934" seo="true" ref="tablet>gallery"/>
+    <file name="g5222x233.jpg" crc="293494237" seo="true" ref="tablet>gallery"/>
+    <file name="i4222x233.jpg" crc="185205260" seo="true" ref="tablet>gallery"/>
+    <file name="p1.jpg" crc="112951930" ref="index:about-us"/>
+    <file name="a1.jpg" crc="408190915" ref="index"/>
+    <file name="i2-u27942-fr.jpg" crc="230656595" ref="index"/>
+    <file name="g2-crop-u25099.jpg" crc="48999719" ref="services"/>
+    <file name="g3-crop-u25097.jpg" crc="400352551" ref="services"/>
+    <file name="i4-crop-u25095.jpg" crc="195222980" ref="services"/>
+    <file name="i3-crop-u28428.jpg" crc="4243230225" ref="services"/>
+    <file name="i5-crop-u30799.jpg" crc="472977584" ref="services"/>
+    <file name="i2-crop-u30811.jpg" crc="483510740" ref="services"/>
+    <file name="i1.jpg" crc="502753745" ref="news"/>
+    <file name="a2-u28587-fr.jpg" crc="73455756" ref="sample-news"/>
+    <file name="a1-u28588-fr.jpg" crc="4288972770" ref="sample-news"/>
+    <file name="g4-u28589-fr.jpg" crc="11975605" ref="sample-news"/>
+    <file name="about1-u29989-fr.jpg" crc="225787714" ref="phone>index"/>
+    <file name="n2-u30060-fr.jpg" crc="4212401014" ref="phone>about-us"/>
+    <file name="n2.jpg" crc="4070836374" ref="phone>sample-news:tablet>about-us:tablet>sample-news:sample-news"/>
+    <file name="about1.jpg" crc="308673784" ref="tablet>index:index:about-us"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="4155065709" ref="tablet>services:tablet>gallery:tablet>news:tablet>contact:tablet>index:tablet>sample-news:tablet>about-us"/>
+      <file name="services.css" crc="3954470131" ref="tablet>services"/>
+      <file name="iefonts_services.css" crc="490927809" ref="tablet>services"/>
+      <file name="gallery.css" crc="390803786" ref="tablet>gallery"/>
+      <file name="iefonts_gallery.css" crc="3973169470" ref="tablet>gallery"/>
+      <file name="news.css" crc="4049402664" ref="tablet>news"/>
+      <file name="iefonts_news.css" crc="3873654551" ref="tablet>news"/>
+      <file name="contact.css" crc="3993394910" ref="tablet>contact"/>
+      <file name="iefonts_contact.css" crc="3791688901" ref="tablet>contact"/>
+      <file name="index.css" crc="388774102" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="3981093991" ref="tablet>index"/>
+      <file name="sample-news.css" crc="4091773113" ref="tablet>sample-news"/>
+      <file name="iefonts_sample-news.css" crc="3815082893" ref="tablet>sample-news"/>
+      <file name="about-us.css" crc="483692130" ref="tablet>about-us"/>
+      <file name="iefonts_about-us.css" crc="62998087" ref="tablet>about-us"/>
+    </folder>
+    <file name="index.html" crc="4238951160" seo="true" mt="1443511792275" redirect="true"/>
+    <file name="about-us.html" crc="4197977313" seo="true" mt="1443511841041" redirect="true"/>
+    <file name="services.html" crc="3888333499" seo="true" mt="1443504311823" redirect="true"/>
+    <file name="gallery.html" crc="4290469710" seo="true" mt="1443504338617" redirect="true"/>
+    <file name="news.html" crc="4006110038" seo="true" mt="1443504765761" redirect="true"/>
+    <file name="contact.html" crc="4265666699" seo="true" mt="1441127235041" redirect="true"/>
+    <file name="sample-news.html" crc="393049277" seo="true" mt="1443511841040" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-master.css" crc="3936869392" ref="phone>contact:phone>sample-news:phone>about-us:phone>services:phone>index:phone>gallery:phone>news"/>
+      <file name="contact.css" crc="3875892189" ref="phone>contact"/>
+      <file name="iefonts_contact.css" crc="68752702" ref="phone>contact"/>
+      <file name="sample-news.css" crc="190003767" ref="phone>sample-news"/>
+      <file name="iefonts_sample-news.css" crc="3820706266" ref="phone>sample-news"/>
+      <file name="about-us.css" crc="3931226428" ref="phone>about-us"/>
+      <file name="iefonts_about-us.css" crc="468441634" ref="phone>about-us"/>
+      <file name="services.css" crc="4178801743" ref="phone>services"/>
+      <file name="iefonts_services.css" crc="453789930" ref="phone>services"/>
+      <file name="index.css" crc="247735543" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="51215865" ref="phone>index"/>
+      <file name="gallery.css" crc="3911422340" ref="phone>gallery"/>
+      <file name="iefonts_gallery.css" crc="20701017" ref="phone>gallery"/>
+      <file name="news.css" crc="3905462699" ref="phone>news"/>
+      <file name="iefonts_news.css" crc="80073964" ref="phone>news"/>
+    </folder>
+    <file name="index.html" crc="357958882" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="about-us.html" crc="4175890947" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="services.html" crc="422480025" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="gallery.html" crc="3963159876" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="news.html" crc="4163336692" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="contact.html" crc="4033815646" seo="true" mt="1443512031224" redirect="true"/>
+    <file name="sample-news.html" crc="4013866012" seo="true" mt="1443512031224" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="3879315277" seo="true" mt="1443511605194" redirect="true"/>
+  <file name="about-us.html" crc="3805657803" seo="true" mt="1443511640713" redirect="true"/>
+  <file name="services.html" crc="3942340121" seo="true" mt="1443503800994" redirect="true"/>
+  <file name="gallery.html" crc="58917075" seo="true" mt="1443503830552" redirect="true"/>
+  <file name="contact.html" crc="3894237290" seo="true" mt="1441234945730" redirect="true"/>
+  <file name="news.html" crc="3776984925" seo="true" mt="1443504149382" redirect="true"/>
+  <file name="sample-news.html" crc="74170768" seo="true" mt="1443511841042" redirect="true"/>
+</manifest>
